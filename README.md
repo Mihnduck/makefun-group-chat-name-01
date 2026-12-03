@@ -9,7 +9,7 @@ Bounty: https://make.fun/bounty/u-shino-name-the-group-chat-between-you-and-the-
 One-line entry for the Make.fun bounty
 `u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39` (Growth, AI-judge).
 
-## Entry (22 characters)
+## Entry (21 characters)
 
 > Me, the Judge & My $2
 

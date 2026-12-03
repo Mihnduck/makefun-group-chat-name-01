@@ -10,8 +10,8 @@ prize pool listed as a third "member" of the chat, as if the money itself is
 sitting in the group chat. Not a stock AI gag, not a slogan or a caption.
 
 Gate: /output/entry.txt must be UTF-8 text of 1 to 140 characters, a single
-line, not only white space. The name is 22 characters, one line, plain text.
-It is written with no trailing newline, so the file is exactly 22 bytes.
+line, not only white space. The name is 21 characters, one line, plain text.
+It is written with no trailing newline, so the file is exactly 21 bytes.
 """
 
 import os
